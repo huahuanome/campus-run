@@ -5,10 +5,10 @@
 ## 作者與部署資料
 
 - 作者：資通四勤 121271041 **請填入你的全名**
-- GitHub Pages：https://huahuanome.github.io/campus-run/（目前尚未發布）
+- GitHub Pages：https://huahuanome.github.io/campus-run/（已發布並確認報名資訊可正常載入）
 - 公開儲存庫：https://github.com/huahuanome/campus-run
 - 試算表檢視連結：https://docs.google.com/spreadsheets/d/1iJUtVWCLLIcNZ4eSsbn8GawCGZtfojooWKs9VCedhzY/edit?usp=sharing（目前只有擁有者可檢視；公開提交前需開放檢視者權限）
-- Apps Script 網頁應用程式 URL：在 `config.js` 填入 `/exec` 網址
+- Apps Script 網頁應用程式 URL：https://script.google.com/macros/s/AKfycbysdVKwTjbxr3Lum_VseGD3q1t-ZwjJS0AWT9zc_izfOa2hR5bI8Rj5prtj_JPOA1092A/exec（已填入 `config.js`）
 
 ## 架構與資料流程
 

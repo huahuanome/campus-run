@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6f2"><title>校慶路跑｜Campus Run</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↗</span><span>Campus Run<small>校慶路跑報名</small></span></a><a class="text-link" href="admin.html">管理後台 ↗</a></header>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">SCHOOL FESTIVAL · RUN TOGETHER</p><h1>把今天，跑成<br><em>自己的里程。</em></h1><p class="hero-note">沿著熟悉的校園路線，挑一個適合自己的距離。完成報名後，系統會為你保留專屬號碼布。</p><div class="event-tags"><span>校慶限定</span><span>3K / 5K / 10K</span><span>電子名單管理</span></div></div>
+      <div class="route-card" aria-label="路跑路線示意圖"><div class="route-top"><span>YOUR NEXT MILE</span><span class="pulse-dot"></span></div><svg class="route-svg" viewBox="0 0 420 250" role="img" aria-label="跑道路線圖"><path d="M26 178 C54 92 132 62 192 92 S302 220 370 156 S355 40 281 53 S182 125 114 142 S39 132 26 178Z" fill="none" stroke="#d4dfd4" stroke-width="3" stroke-dasharray="6 9"/><path d="M26 178 C54 92 132 62 192 92 S302 220 370 156" fill="none" stroke="#ea6b4b" stroke-width="6" stroke-linecap="round"/><circle cx="26" cy="178" r="9" fill="#193d35"/><circle cx="370" cy="156" r="10" fill="#ea6b4b"/><path d="M370 146v-31m0 0 22 6-22 7" fill="none" stroke="#193d35" stroke-width="3" stroke-linejoin="round"/></svg><div class="route-bottom"><strong>START WHERE YOU ARE</strong><span>01 / 03</span></div><div class="route-stamp">RUN<br>CLUB</div></div>
+    </section>
+    <section class="event-overview" aria-live="polite"><div><span class="eyebrow">RACE INFO</span><h2 id="event-name">校慶校園路跑</h2><p id="event-state" class="state-line">正在載入報名資訊…</p></div><div class="info-metrics"><div><strong id="capacity-count">—</strong><span>總名額</span></div><div><strong id="confirmed-count">—</strong><span>正取</span></div><div><strong id="waitlist-count">—</strong><span>候補</span></div></div><div class="deadline-box"><span>報名截止</span><strong id="deadline">載入中</strong></div></section>
+    <div id="config-notice" class="notice notice-warning" hidden></div>
+    <section class="content-grid">
+      <div class="panel form-panel"><div class="section-heading"><div><p class="eyebrow">01 · JOIN THE RUN</p><h2>報名資料</h2></div><span class="section-number">A</span></div><div class="notice notice-soft">課程作業示範，請勿填寫真實姓名、電話或 Email。請使用假資料。</div>
+        <form id="registration-form" novalidate>
+          <div class="field-grid"><label class="field">姓名<input name="name" autocomplete="off" maxlength="80" placeholder="例如：林小跑" required><small class="field-error" data-error="name"></small></label><label class="field">Email<input name="email" type="email" autocomplete="off" placeholder="runner@example.test" required><small class="field-error" data-error="email"></small></label><label class="field">電話<input name="phone" inputmode="numeric" maxlength="10" placeholder="09 開頭，共 10 碼" required><small class="field-error" data-error="phone"></small></label><label class="field">T 恤尺寸<select name="shirtSize" required><option value="">請選擇尺寸</option><option>S</option><option>M</option><option>L</option><option>XL</option></select><small class="field-error" data-error="shirtSize"></small></label></div>
+          <fieldset class="choice-field"><legend>選擇路跑組別</legend><div class="choice-row"><label class="choice-card"><input type="radio" name="group" value="3K" required><span class="choice-distance">3K</span><span>輕鬆出發</span></label><label class="choice-card"><input type="radio" name="group" value="5K"><span class="choice-distance">5K</span><span>剛好挑戰</span></label><label class="choice-card"><input type="radio" name="group" value="10K"><span class="choice-distance">10K</span><span>全力以赴</span></label></div><small class="field-error" data-error="group"></small></fieldset>
+          <label class="consent-row"><input name="consent" type="checkbox"><span>我已閱讀個資告知：資料僅供課程作業示範與報名流程測試，測試名單將於作業檢核後刪除。<small class="field-error" data-error="consent"></small></span></label>
+          <button id="register-button" class="button button-primary button-wide" type="submit">送出報名 <span aria-hidden="true">↗</span></button><p class="form-footnote">每個 Email 僅能保留一筆有效報名。</p>
+        </form><div id="registration-result" class="result-card" hidden aria-live="polite"></div>
+      </div>
+      <aside class="panel side-panel"><div class="section-heading"><div><p class="eyebrow">02 · FIND YOUR ENTRY</p><h2>查詢與取消</h2></div><span class="section-number">B</span></div><p class="muted">輸入報名成功後取得的 8 碼查詢碼與 Email。</p><form id="lookup-form" novalidate><label class="field">查詢碼<input name="lookupCode" autocomplete="off" maxlength="8" placeholder="例如 A1B2C3D4" required><small class="field-error" data-error="lookupCode"></small></label><label class="field">Email<input name="email" type="email" autocomplete="off" placeholder="runner@example.test" required><small class="field-error" data-error="email"></small></label><button id="lookup-button" class="button button-secondary button-wide" type="submit">查詢報名</button></form><div id="lookup-result" class="lookup-result" hidden aria-live="polite"></div><div id="cancel-confirm" class="cancel-confirm" hidden><p>確定要取消這筆報名嗎？若你是正取，候補第一位會自動遞補。</p><button id="confirm-cancel" class="button button-danger" type="button">確認取消</button><button id="dismiss-cancel" class="button button-quiet" type="button">返回</button></div><div class="side-divider"></div><div class="shirt-note"><span class="shirt-icon" aria-hidden="true">✳</span><div><strong>選好尺寸，留住紀念</strong><p>後台會統計正取跑者的 T 恤尺寸，方便活動準備。</p></div></div></aside>
+    </section>
+    <section class="distance-strip"><p class="eyebrow">PICK YOUR PACE</p><div><article><span>01</span><strong>3K</strong><p>適合第一次參加路跑的你</p></article><article><span>02</span><strong>5K</strong><p>兼顧節奏與耐力的距離</p></article><article><span>03</span><strong>10K</strong><p>為自己設定一個新目標</p></article></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand">Campus Run <span>·</span> 校慶路跑</div><div class="footer-meta"><span>資通四勤 121271041 <b data-author>請填入你的全名</b></span><a data-source href="https://github.com/huahuanome/campus-run" target="_blank" rel="noreferrer">原始碼</a><span>前端 <b data-frontend-version>v2</b></span><span>API <b data-api-version>—</b></span></div></footer>
+  <script src="config.js"></script><script src="api.js"></script><script src="app.js"></script>
+</body></html>
+

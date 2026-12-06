@@ -26,7 +26,7 @@ flowchart LR
 
 1. 建立名為 `campus-run` 的空白 Google 試算表，從「擴充功能 → Apps Script」開啟專案。
 2. 將 `gas/Code.gs` 全文貼入 Apps Script 並儲存。
-3. 在「專案設定 → 指令碼屬性」新增 `ADMIN_PASSWORD`，值設為課程指定的管理密碼 `just-admin`。
+3. 在「專案設定 → 指令碼屬性」新增 `ADMIN_PASSWORD`，填入課程要求的管理密碼；請勿將密碼提交至公開儲存庫。
 4. 選取 `setup` 並執行，完成 Google 授權；程式會建立 `registrations` 和 `settings` 工作表。
 5. 以「部署 → 新增部署作業 → 網頁應用程式」部署，執行身分選自己，存取者依課程要求選任何人，複製結尾為 `/exec` 的網址。
 6. 將該網址填入 `config.js` 的 `API_URL`。
